@@ -1,0 +1,5 @@
+1) F. The app shall allow the user to set delivery time and destination.
+2) F. The app shall allow the user to manually sort the entries based on different factors.
+3) F. The app shall allow the user to filter the entries based on different factors.
+
+For the milestone copy this link:
