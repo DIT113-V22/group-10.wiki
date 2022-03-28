@@ -3,3 +3,4 @@
 3) F. The app shall allow the user to filter the entries based on different factors.
 
 For the milestone copy this link:
+https://github.com/DIT113-V22/group-10/milestone/5
