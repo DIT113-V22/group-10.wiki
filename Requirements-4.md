@@ -3,3 +3,5 @@
 3) F. The system shall store the information regarding each successful delivery and transaction.
 4) F. The app shall allow the user to give feedback for their experience with the delivery.
 
+For the milestone copy this link:
+https://github.com/DIT113-V22/group-10/milestone/4
