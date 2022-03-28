@@ -5,5 +5,5 @@
 5) F. The app shall be able to display all the deliveries.
 6) F. The app shall allow the users to update their information and preferences.
 
-
-
+For the milestone copy this link:
+https://github.com/DIT113-V22/group-10/milestone/3
