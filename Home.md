@@ -1,4 +1,4 @@
-**# **Welcome to Hermes project wiki page!****
+# **Welcome to Hermes Project wiki page**
 
 
 
@@ -6,6 +6,7 @@
 
 This project is associated with DIT113 (system development) course at university of Gothenburg and was developed by group 10 students.
 Here you can find more information about the project.
+
 Click on the link to get to the [README](https://github.com/DIT113-V22/group-10/blob/master/README.md)
 
 ## **Milestones**
@@ -16,6 +17,7 @@ Click on the link to get to the [README](https://github.com/DIT113-V22/group-10/
 * [Authentication and feedback](https://github.com/DIT113-V22/group-10/wiki/Authentication-and-feedback-requirements)
 * [Ordering delivery](https://github.com/DIT113-V22/group-10/wiki/Ordering-delivery)
 * [Stretch requirements](https://github.com/DIT113-V22/group-10/wiki/Stretch-requirements)
+
 Follow the link to get to the [milestones](https://github.com/DIT113-V22/group-10/milestones)
 
 ## **Documentation**
