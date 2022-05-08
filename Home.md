@@ -1,15 +1,15 @@
 **# **Welcome to Hermes project wiki page!****
 
-***
 
-## **Introduction*
-***
+
+## **Introduction**
+
 This project is associated with DIT113 (system development) course at university of Gothenburg and was developed by group 10 students.
 Here you can find more information about the project.
 Click on the link to get to the [README](https://github.com/DIT113-V22/group-10/blob/master/README.md)
 
 ## **Milestones**
-***
+
 * [Make car go vroom](https://github.com/DIT113-V22/group-10/wiki/Car-go-vroom-requirements)
 * [Sanity control](https://github.com/DIT113-V22/group-10/wiki/Sanity-control-requirements)
 * [App functionality and UI](https://github.com/DIT113-V22/group-10/wiki/App-functionality-and-UI-requirements)
@@ -19,20 +19,20 @@ Click on the link to get to the [README](https://github.com/DIT113-V22/group-10/
 Follow the link to get to the [milestones](https://github.com/DIT113-V22/group-10/milestones)
 
 ## **Documentation**
-***
+
 
 * User Manual
 * Use case diagram
 * Class diagram
 
 ## **Demo**
-***
+
 
 * Watch Demo
 
-***
+
 ## **Contributors**
-***
+
 
 * Yasamin Fazelidehkordi
 * Julia Ayvazian
