@@ -3,3 +3,4 @@
 ## **Milestone**
 For the milestone follow the link [Emulator map](https://github.com/DIT113-V22/group-10/milestone/8)
 ## **Related user stories**
+* [Modding Emulator's map](https://github.com/DIT113-V22/group-10/issues/52#issue-1229606354)
