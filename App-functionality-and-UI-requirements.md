@@ -6,6 +6,7 @@
 5) F. The app shall be able to display all the deliveries.
 6) F. The app shall allow the users to update their information and preferences.
 7) F. The car control layout shall be provided with landscape mode.
+8) F. The app shall allow the user to end a delivery.
 
 ## **Milestone**
 For the milestone follow this link:
