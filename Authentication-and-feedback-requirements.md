@@ -3,6 +3,7 @@
 2) F. The app shall check the user's credentials to make sure that the user picking it up is the same user who has set the delivery.
 3) F. The system shall store the information regarding each successful delivery and transaction.
 4) F. The app shall allow the user to give feedback for their experience with the delivery.
+5) F. The app shall provide the user with terms and conditions of using the app.
 
 ## **Milestone**
 For the milestone follow this link:
