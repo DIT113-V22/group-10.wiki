@@ -19,3 +19,5 @@ For the milestone follow this link:
 * [Update profile](https://github.com/DIT113-V22/group-10/issues/14#issue-1186306536)
 * [Display all deliveries](https://github.com/DIT113-V22/group-10/issues/13#issue-1186304304)
 * [Landscape mode](https://github.com/DIT113-V22/group-10/issues/44#issue-1226482453)
+* [Connecting shopping, display deliveries and steering](https://github.com/DIT113-V22/group-10/issues/65#issue-1243949342)
+
