@@ -1,11 +1,13 @@
 # **Welcome to Hermes Project wiki page**
 
+<img width="700" alt="Screenshot_2022-05-23_at_12 13 59" src="https://user-images.githubusercontent.com/95288826/169807020-e4e2212c-12f6-441e-a034-76cccda25005.png">
+
+<img width="190" alt="Screenshot_2022-05-23_at_12 12 44" src="https://user-images.githubusercontent.com/95288826/169807201-97286609-aaa5-486f-8a74-f8d636667779.png">
 
 
 ## **Introduction**
 
-This project is associated with DIT113 (system development) course at university of Gothenburg and was developed by group 10 students.
-Here you can find more information about the project.
+This project is associated with DIT113 (system development) course at university of Gothenburg and was developed by students of group 10.
 
 Click on the link to get to the [README](https://github.com/DIT113-V22/group-10/blob/master/README.md)
 
