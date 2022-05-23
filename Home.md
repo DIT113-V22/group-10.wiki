@@ -11,7 +11,7 @@ This project is associated with DIT113 (system development) course at university
 
 Click on the link to get to the [README](https://github.com/DIT113-V22/group-10/blob/master/README.md)
 
-## **Milestones & Requirements**
+## **Features & Requirements**
 
 * [Make car go vroom](https://github.com/DIT113-V22/group-10/wiki/Car-go-vroom-requirements)
 * [Sanity control](https://github.com/DIT113-V22/group-10/wiki/Sanity-control-requirements)
