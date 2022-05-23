@@ -10,3 +10,4 @@ For the milestone follow this link:
 [Authentication and user feedback](https://github.com/DIT113-V22/group-10/milestone/4)
 ## **Related user stories**
 * [Feedback availability](https://github.com/DIT113-V22/group-10/issues/33#issue-1210925377)
+* [Terms and conditions](https://github.com/DIT113-V22/group-10/issues/66#issue-1243950113)
