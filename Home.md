@@ -25,7 +25,7 @@ Follow the link to get to the [milestones](https://github.com/DIT113-V22/group-1
 
 * User Manual
 * Use case diagram
-* Class diagram
+* [Class Diagram](https://github.com/DIT113-V22/group-10/wiki/Class-Diagram)
 
 ## **Demo**
 
