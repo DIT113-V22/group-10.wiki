@@ -45,8 +45,8 @@ Follow the link to get to the [milestones](https://github.com/DIT113-V22/group-1
 * [Emrik Dunvlad](https://github.com/Kirme1)
 * [Daniël J Coetzer](https://github.com/DanielJCoetzer)
 * [Patrik Samcenko](https://github.com/nihilisss)
-## **Credit to**
-### **Course coordinator**
+## **Project Supervisors**
+### **Course Coordinator**
 * _Dimitris Platis_
 ### **Course Examiner**
 * _Francisco Gomes_
