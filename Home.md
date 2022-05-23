@@ -36,9 +36,9 @@ Follow the link to get to the [milestones](https://github.com/DIT113-V22/group-1
 ## **Contributors**
 
 
-* Yasamin Fazelidehkordi
-* Julia Ayvazian
-* Amin Mahmoudifard
-* Emrik Dunvald
-* Daniël Coetzer
-* Patrik Samcenko
+* [Yasamin Fazelidehkordi](https://github.com/YasaminFazeli)
+* [Julia Ayvazian](https://github.com/juliaayvazian)
+* [Amin Mahmoudifard](https://github.com/aminmahmoam)
+* [Emrik Dunvlad](https://github.com/Kirme1)
+* [Daniël J Coetzer](https://github.com/DanielJCoetzer)
+* [Patrik Samcenko](https://github.com/nihilisss)
