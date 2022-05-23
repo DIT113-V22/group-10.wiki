@@ -16,6 +16,8 @@ Click on the link to get to the [README](https://github.com/DIT113-V22/group-10/
 * [App functionality and UI](https://github.com/DIT113-V22/group-10/wiki/App-functionality-and-UI-requirements)
 * [Authentication and feedback](https://github.com/DIT113-V22/group-10/wiki/Authentication-and-feedback-requirements)
 * [Ordering delivery](https://github.com/DIT113-V22/group-10/wiki/Ordering-delivery)
+* [Emulator's map](https://github.com/DIT113-V22/group-10/milestone/8)
+* [Adding quality of life improvements to the app](https://github.com/DIT113-V22/group-10/milestone/5)
 * [Stretch requirements](https://github.com/DIT113-V22/group-10/wiki/Stretch-requirements)
 
 Follow the link to get to the [milestones](https://github.com/DIT113-V22/group-10/milestones)
@@ -42,3 +44,10 @@ Follow the link to get to the [milestones](https://github.com/DIT113-V22/group-1
 * [Emrik Dunvlad](https://github.com/Kirme1)
 * [Daniël J Coetzer](https://github.com/DanielJCoetzer)
 * [Patrik Samcenko](https://github.com/nihilisss)
+## **Credit to**
+### **Course coordinator**
+* _Dimitris Platis_
+### **Course Examiner**
+* _Francisco Gomes_
+
+_
