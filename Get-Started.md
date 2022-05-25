@@ -1,4 +1,4 @@
-## **Installation Guide for Open source Developers**
+## **Installation Guide for Open Source Developers**
 ## **1. Install an IDE**
 It is suggested to use either of the two options below:
 * [Arduino IDE](https://www.arduino.cc/en/software)
@@ -16,7 +16,7 @@ Click on the links below to get set up instructions:
 ## **5. MQTT**
 Download and install [Mosquitto Broker](https://mosquitto.org/download/)
 ## **6. Get Started**
-1. Get The Hermes app via one of the following ways:
+1. Get the Hermes app via one of the following ways:
 *  Clone the repository by running this command in the terminal: git clone https://github.com/DIT113-V22/group-10.git
 * Download the Zipfile
 2. Open Hermes app in Android studio and run it.
