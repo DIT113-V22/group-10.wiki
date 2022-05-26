@@ -10,6 +10,12 @@ Click on the links below to get set up instructions:
 * [Windows](https://github.com/ItJustWorksTM/smce-gd/wiki/Windows-setup)
 * [MacOS](https://github.com/ItJustWorksTM/smce-gd/wiki/MacOS-setup)
 * [Linux](https://github.com/ItJustWorksTM/smce-gd/wiki/Debian-based-Linux-setup)
+## **4. Set up emulator's map**
+1. Download the emulator's new map from this link: [SmartCar City](https://drive.google.com/drive/folders/1X9YekyKpCDLUlYhUHkxzEvPvUZvsJs87?usp=sharing)
+
+2. Switch the running map on emulator the the smartCar city map.
+
+As an example, you can follow the instructions in this link: 
 ## **4. Install Android Studio**
 * Download and install [Android Studio](https://developer.android.com/studio/install)
 * Set up [SDK](https://developer.android.com/about/versions/11/setup-sdk)
@@ -20,7 +26,10 @@ Download and install [Mosquitto Broker](https://mosquitto.org/download/)
 *  Clone the repository by running this command in the terminal: git clone https://github.com/DIT113-V22/group-10.git
 * Download the Zipfile
 2. Open Hermes app in Android studio and run it.
-3. Open the smartCar.ino in SMCE emulator and click on start.
+3. Open the smartCar.ino in SMCE emulator.
+4. Switch the map.
+5. Compile the sketch.
+6. Click on start to see the car.
 ## **Libraries**
 * [smartCar shield](https://www.arduinolibraries.info/libraries/smartcar-shield)
 * [Zerokol Joystick View](https://blog.zerokol.com/2012/03/joystickview-custom-android-view-to.html)
