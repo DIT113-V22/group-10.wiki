@@ -1,3 +1,5 @@
+## **Description**
+The SMCE emulator runs the provided map, which shows an actual city with streets and buildings. The emulator successfully compiles and starts the smartCar sketch. There are houses provided in the map, indicating the possible car destinations that customers will steer the car to.
 ## **Requirements**
 1.F. The emulator shall provide a small neighborhood in as a map.
 ## **Milestone**
