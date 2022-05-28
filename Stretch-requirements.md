@@ -1,10 +1,9 @@
 ## **Description**
 The user can set their desired date and time for receiving their deliveries. The customers can sort their delivery lists with the provided sorting options such as newest and oldest and also on ongoing and completed. 
 ## **Requirements**
-1) F. The app shall allow the user to set delivery time and date.
-2) F. The app shall allow the user to manually sort the entries based on different factors.
-3) F. The app shall allow the user to filter the entries based on different factors.
-4) F. The app shall allow the users to sort their deliveries based on some specific characteristic.
+1) F. The app shall allow the user to manually sort the entries based on different factors.
+2) F. The app shall allow the user to filter the entries based on different factors.
+3) F. The app shall allow the users to sort their deliveries based on some specific characteristic.
 
 ## **Milestone**
 For the milestone follow this link:
