@@ -15,14 +15,14 @@ Click on the links below to get set up instructions:
 
 2. Unzip the package.
 
-3. Go to pck folder and add the mine.pck file to the following folder:
+3. Go to pck folder and add the Hermes_city.pck file to the following folder:
 
      Finder> Go> press and keep option key> Library folder shows up, open it> Application Support> find Godot> then app_userdata> SMCE> mods and put the 
-     downloaded mine.pck inside the mod folder.
+     downloaded Hermes_city.pck inside the mod folder.
 
    The complete path will be like the following:
 
-   Users/something/Library/Application\ Support/ Godot/app_userdata/SMCE/mods/mine.pck
+   Users/something/Library/Application\ Support/ Godot/app_userdata/SMCE/mods/Hermes_city.pck
 
 4. Open the SMCE and Switch the running map on emulator to the Hermes map.
 
