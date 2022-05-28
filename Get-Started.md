@@ -11,17 +11,27 @@ Click on the links below to get set up instructions:
 * [MacOS](https://github.com/ItJustWorksTM/smce-gd/wiki/MacOS-setup)
 * [Linux](https://github.com/ItJustWorksTM/smce-gd/wiki/Debian-based-Linux-setup)
 ## **4. Set up emulator's map**
-1. Download the emulator's new map from this link: [SmartCar City](https://drive.google.com/drive/folders/1X9YekyKpCDLUlYhUHkxzEvPvUZvsJs87?usp=sharing)
+1. Download Mod-package.zip from this link: [SmartCar City](https://drive.google.com/drive/folders/1X9YekyKpCDLUlYhUHkxzEvPvUZvsJs87?usp=sharing)
 
-2. Switch the running map on emulator the the smartCar city map.
+2. Unzip the package.
 
-As an example, you can follow the instructions in this link: 
-## **4. Install Android Studio**
+3. Go to pck folder and add the mine.pck file to the following folder:
+
+     Finder> Go> press and keep option key> Library folder shows up, open it> Application Support> find Godot> then app_userdata> SMCE> mods and put the 
+     downloaded mine.pck inside the mod folder.
+
+   The complete path will be like the following:
+
+   Users/something/Library/Application\ Support/ Godot/app_userdata/SMCE/mods/mine.pck
+
+4. Open the SMCE and Switch the running map on emulator to the Hermes map.
+
+## **5. Install Android Studio**
 * Download and install [Android Studio](https://developer.android.com/studio/install)
 * Set up [SDK](https://developer.android.com/about/versions/11/setup-sdk)
-## **5. MQTT**
+## **6. MQTT**
 Download and install [Mosquitto Broker](https://mosquitto.org/download/)
-## **6. Get Started**
+## **7. Get Started**
 1. Get the Hermes app via one of the following ways:
 *  Clone the repository by running this command in the terminal: git clone https://github.com/DIT113-V22/group-10.git
 * Download the Zipfile
@@ -30,6 +40,13 @@ Download and install [Mosquitto Broker](https://mosquitto.org/download/)
 4. Switch the map.
 5. Compile the sketch.
 6. Click on start to see the car.
+## **Database**
+The data related to created accounts, submitted deliveries and user feedbacks are stored in a MongoDB database. For getting more information about the inner works of the database go to [MongoDB](https://www.mongodb.com/) and sign in with this credentials to see the database details:
+
+email: hermesDeliveryApp@protonmail.com
+
+password: hermesApp
+
 ## **Libraries**
 * [smartCar shield](https://www.arduinolibraries.info/libraries/smartcar-shield)
 * [Zerokol Joystick View](https://blog.zerokol.com/2012/03/joystickview-custom-android-view-to.html)
